@@ -1,0 +1,24 @@
+{
+  "name": "RobloxGame",
+  "servePort": 34872,
+  "tree": {
+    "$className": "DataModel",
+    "StarterPlayer": {
+      "StarterCharacterScripts": {
+        "Mouvement": {
+          "$path": "Mouvement.lua"
+        }
+      },
+      "StarterPlayerScripts": {
+        "Camera": {
+          "$path": "Camera.lua"
+        }
+      }
+    },
+    "ReplicatedStorage": {
+      "Apparence": {
+        "$path": "Apparence.lua"
+      }
+    }
+  }
+}
